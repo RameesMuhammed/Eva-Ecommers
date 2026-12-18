@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <path d="M225 125L130 185L170 265L210 245V485H390V245L430 265L470 185L375 125C355 150 245 150 225 125Z" fill="#18181B" stroke="#27272A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M245 125L300 185L355 125" stroke="#52525B" stroke-width="4"/>
+  <rect x="315" y="210" width="54" height="54" rx="6" stroke="#71717A" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="342" y="241" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10" font-weight="600">CHEST</text>
+</svg>

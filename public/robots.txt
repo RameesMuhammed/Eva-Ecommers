@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /shop/
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://evasignage.ae/shop/sitemap.xml

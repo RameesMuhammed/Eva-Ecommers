@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: eva-signage-ecommerce
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: PAYMENT_PROVIDER
+        value: stripe
+      - key: PAYMENT_MODE
+        value: sandbox
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CURRENCY
+        value: AED
+      - key: UAE_VAT_RATE
+        value: "0.05"

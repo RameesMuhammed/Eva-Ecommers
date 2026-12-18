@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <ellipse cx="290" cy="485" rx="145" ry="22" fill="#E5E7EB"/>
+  <path d="M400 215H448C485 215 510 245 510 285V335C510 375 485 405 448 405H400" stroke="#D1D5DB" stroke-width="28" stroke-linecap="round"/>
+  <path d="M400 215H448C485 215 510 245 510 285V335C510 375 485 405 448 405H400" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <rect x="155" y="155" width="250" height="315" rx="22" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="4"/>
+  <ellipse cx="280" cy="158" rx="124" ry="18" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="3"/>
+  <rect x="195" y="210" width="170" height="190" rx="8" stroke="#D1D5DB" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="280" y="310" text-anchor="middle" fill="#9CA3AF" font-family="Inter, sans-serif" font-size="14" font-weight="600">PRINT AREA</text>
+</svg>

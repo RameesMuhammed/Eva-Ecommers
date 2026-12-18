@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <ellipse cx="300" cy="515" rx="155" ry="16" fill="#E5E7EB"/>
+  <path d="M220 220V145C220 105 250 85 300 85C350 85 380 105 380 145V220" stroke="#D6CEBF" stroke-width="18" stroke-linecap="round"/>
+  <rect x="145" y="210" width="310" height="295" rx="14" fill="#F5F0E6" stroke="#D6CEBF" stroke-width="4"/>
+  <rect x="195" y="265" width="210" height="185" rx="8" stroke="#A8A29E" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="300" y="362" text-anchor="middle" fill="#78716C" font-family="Inter, sans-serif" font-size="13" font-weight="600">CANVAS PRINT AREA</text>
+</svg>

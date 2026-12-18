@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <ellipse cx="300" cy="515" rx="95" ry="14" fill="#E5E7EB"/>
+  <rect x="255" y="90" width="90" height="45" rx="10" fill="#374151"/>
+  <rect x="262" y="135" width="76" height="22" fill="#9CA3AF"/>
+  <rect x="225" y="157" width="150" height="345" rx="28" fill="#18181B"/>
+  <rect x="255" y="220" width="90" height="210" rx="8" stroke="#52525B" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="300" y="330" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="12" font-weight="600">ENGRAVE</text>
+</svg>

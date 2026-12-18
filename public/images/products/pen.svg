@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F7F8"/>
+  <ellipse cx="300" cy="410" rx="210" ry="14" fill="#E5E7EB"/>
+  <g transform="rotate(-14 300 300)">
+    <rect x="105" y="272" width="350" height="44" rx="22" fill="#1F2937"/>
+    <rect x="445" y="278" width="28" height="32" rx="6" fill="#CBD5E1"/>
+    <path d="M105 276L58 294L105 312V276Z" fill="#CBD5E1"/>
+    <path d="M72 288L54 294L72 300V288Z" fill="#374151"/>
+    <rect x="330" y="258" width="105" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="175" y="280" width="165" height="28" rx="4" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="257" y="299" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11" font-weight="600">LASER / UV AREA</text>
+  </g>
+</svg>
