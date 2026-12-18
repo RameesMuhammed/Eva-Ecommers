@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVA Signage UAE – Online E-Commerce Platform Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      background: #f4f4f5;
+      color: #18181b;
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid #e4e4e7;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+    .header {
+      background: #09090b;
+      color: #ffffff;
+      padding: 40px 36px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #09090b;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+    }
+    .brand-title { font-size: 18px; font-weight: 700; letter-spacing: 0.02em; }
+    .brand-sub { font-size: 12px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 0.08em; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 12px;
+      font-weight: 600;
+      color: #e4e4e7;
+    }
+    .header h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .header p {
+      font-size: 15px;
+      color: #d4d4d8;
+      max-width: 640px;
+    }
+    .content { padding: 36px; }
+    .section { margin-bottom: 32px; }
+    .section:last-child { margin-bottom: 0; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #71717a;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e4e4e7;
+    }
+    .cta-box {
+      background: #fafafa;
+      border: 1px solid #e4e4e7;
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .link-card {
+      display: block;
+      text-decoration: none;
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-radius: 12px;
+      padding: 16px;
+      color: #09090b;
+      transition: all 0.15s ease;
+    }
+    .link-card:hover {
+      border-color: #09090b;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+    .link-card.primary {
+      background: #09090b;
+      color: #ffffff;
+      border-color: #09090b;
+    }
+    .link-card .label { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+    .link-card .desc { font-size: 12px; color: #71717a; }
+    .link-card.primary .desc { color: #a1a1aa; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .feature {
+      background: #fafafa;
+      border: 1px solid #e4e4e7;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .feature h3 { font-size: 14px; font-weight: 700; margin-bottom: 6px; color: #09090b; }
+    .feature p { font-size: 13px; color: #52525b; }
+    .cred-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-size: 13px;
+      color: #78350f;
+    }
+    .cred-box strong { color: #451a03; }
+    .cred-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 8px;
+    }
+    .code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #ffffff;
+      border: 1px solid #fcd34d;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #18181b;
+    }
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cat-pill {
+      background: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #27272a;
+    }
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      font-size: 13px;
+    }
+    .branch {
+      border: 1px solid #e4e4e7;
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .branch-name { font-weight: 700; color: #09090b; margin-bottom: 4px; }
+    .branch-addr { color: #52525b; font-size: 12px; }
+    .footer {
+      background: #09090b;
+      color: #a1a1aa;
+      padding: 24px 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+    }
+    .wa-btn {
+      display: inline-block;
+      background: #059669;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .wa-btn:hover { background: #047857; }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .container { box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="brand-row">
+        <div class="brand">
+          <div class="logo-box">EVA</div>
+          <div>
+            <div class="brand-title">EVA SIGNAGE</div>
+            <div class="brand-sub">UAE Commercial Printing &amp; Corporate Merchandise</div>
+          </div>
+        </div>
+        <span class="badge">Live E-Commerce Platform Preview</span>
+      </div>
+      <h1>EVA Signage Online Store – Client Preview</h1>
+      <p>
+        We are pleased to share the interactive preview of the new <strong>EVA Signage UAE E-Commerce Platform</strong>,
+        designed to integrate seamlessly with <strong>evasignage.ae/shop/</strong> with English &amp; Arabic (RTL) support,
+        AED tiered pricing, custom product designer, UAE checkout, and full production management.
+      </p>
+    </div>
+
+    <!-- Main Body -->
+    <div class="content">
+      <!-- Live Preview Links -->
+      <div class="section">
+        <div class="section-title">1. Live Preview Links</div>
+        <div class="cta-box">
+          <div class="link-grid">
+            <a class="link-card primary" href="https://54362d5c297520.app.lhr.life/shop" target="_blank" rel="noreferrer">
+              <div class="label">Open Online Storefront →</div>
+              <div class="desc">Browse catalog, categories, English/Arabic toggle &amp; AED pricing</div>
+            </a>
+            <a class="link-card" href="https://54362d5c297520.app.lhr.life/shop/customize/1" target="_blank" rel="noreferrer">
+              <div class="label">Interactive Product Designer →</div>
+              <div class="desc">Upload logo, position, resize, rotate &amp; preview live</div>
+            </a>
+            <a class="link-card" href="https://54362d5c297520.app.lhr.life/shop/request-quote" target="_blank" rel="noreferrer">
+              <div class="label">Bulk Corporate Quote →</div>
+              <div class="desc">Request formal AED quotations for bulk &amp; event orders</div>
+            </a>
+            <a class="link-card" href="https://54362d5c297520.app.lhr.life/admin" target="_blank" rel="noreferrer">
+              <div class="label">Admin &amp; Production Console →</div>
+              <div class="desc">Manage products, pricing, orders, quotes &amp; manufacturing</div>
+            </a>
+          </div>
+          <p style="font-size: 12px; color: #71717a;">
+            <strong>Note:</strong> Replace the preview URL above with your permanent domain (e.g. <code>https://evasignage.ae/shop</code> or Render URL) once deployed to production.
+          </p>
+        </div>
+      </div>
+
+      <!-- Test Credentials -->
+      <div class="section">
+        <div class="section-title">2. Demo Access &amp; Test Coupon</div>
+        <div class="cred-box">
+          <div><strong>Admin Dashboard Login</strong> (via <em>Account → Sign In</em> or <code>/admin</code>):</div>
+          <div class="cred-row">
+            <span>Email: <span class="code">admin@evasignage.ae</span></span>
+            <span>Password: <span class="code">EvaAdmin@2026</span></span>
+            <span>Test Coupon (10% off AED 500+): <span class="code">EVA10</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Categories -->
+      <div class="section">
+        <div class="section-title">3. Configurable Product Catalog (8 Categories)</div>
+        <div class="categories">
+          <span class="cat-pill">Customized Pens</span>
+          <span class="cat-pill">Customized Mugs &amp; Drinkware</span>
+          <span class="cat-pill">Notebooks &amp; Books</span>
+          <span class="cat-pill">Corporate Stationery</span>
+          <span class="cat-pill">Promotional Products</span>
+          <span class="cat-pill">Bags &amp; Packaging</span>
+          <span class="cat-pill">Corporate Gift Sets</span>
+          <span class="cat-pill">Apparel &amp; Uniforms</span>
+        </div>
+      </div>
+
+      <!-- Platform Capabilities -->
+      <div class="section">
+        <div class="section-title">4. Key Platform Capabilities</div>
+        <div class="features">
+          <div class="feature">
+            <h3>Custom Product Designer</h3>
+            <p>Upload PNG, JPG, SVG, or PDF artwork, drag-and-drop logo placement, resize/rotate, add custom text, and save original print files separately from previews.</p>
+          </div>
+          <div class="feature">
+            <h3>Smart Quantity Pricing (AED)</h3>
+            <p>Server-calculated tiered bulk pricing, printing method setup &amp; per-side fees, packaging options, coupons, emirate shipping, and 5% UAE VAT.</p>
+          </div>
+          <div class="feature">
+            <h3>UAE 7-Emirate Checkout</h3>
+            <p>Supports UAE mobile validation, courier delivery across all 7 Emirates, free Ras Al Khaimah &amp; Dubai branch pickup, and Stripe / Telr / PayTabs gateway adapters.</p>
+          </div>
+          <div class="feature">
+            <h3>12-Stage Production Workflow</h3>
+            <p>Enforces payment confirmation and customer artwork approval before orders enter the production queue, with QC tracking and printable UAE VAT tax invoices.</p>
+          </div>
+          <div class="feature">
+            <h3>Bilingual English &amp; Arabic (RTL)</h3>
+            <p>Instant one-click language switch between English (LTR) and Arabic (RTL) across navigation, catalog, and storefront.</p>
+          </div>
+          <div class="feature">
+            <h3>WhatsApp &amp; Corporate Quotes</h3>
+            <p>Dynamic product-specific WhatsApp enquiries (+971 50 845 6400) and a complete bulk quotation management system.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Branches -->
+      <div class="section">
+        <div class="section-title">5. EVA Signage UAE Branches</div>
+        <div class="branches">
+          <div class="branch">
+            <div class="branch-name">Ras Al Khaimah – Flagship Hub</div>
+            <div class="branch-addr">EVA Advertising, Opposite Immigration, Al Nakheel, Ras Al Khaimah, UAE<br />Tel: +971 7 223 9044</div>
+          </div>
+          <div class="branch">
+            <div class="branch-name">Ras Al Khaimah – Stamps &amp; Printing</div>
+            <div class="branch-addr">EVA Stamps &amp; Printing, Al Nakheel, Ras Al Khaimah, UAE<br />Tel: +971 7 244 6657</div>
+          </div>
+          <div class="branch">
+            <div class="branch-name">Dubai Branch</div>
+            <div class="branch-addr">EVA Advertising – Dubai, 39th Street, Al Karama, Dubai, UAE<br />WhatsApp: +971 50 845 6400</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div>
+        <strong>EVA Signage / EVA Advertising &amp; Printing UAE</strong><br />
+        Email: info@evasignage.ae &nbsp;|&nbsp; Website: https://evasignage.ae/
+      </div>
+      <a class="wa-btn" href="https://wa.me/971508456400?text=Hello%20EVA%20Signage%2C%20I%20reviewed%20the%20online%20store%20preview%20and%20would%20like%20to%20share%20feedback." target="_blank" rel="noreferrer">
+        Chat on WhatsApp (+971 50 845 6400)
+      </a>
+    </div>
+  </div>
+</body>
+</html>
